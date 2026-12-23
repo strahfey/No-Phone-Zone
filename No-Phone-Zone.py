@@ -4,7 +4,7 @@ import pygame
 import time
 
 pygame.mixer.init()
-sound = pygame.mixer.Sound("alarm.mp3")
+sound = pygame.mixer.Sound("alert.mp3")
 
 model = YOLO("yolov8n.pt")
 webcam = cv2.VideoCapture(0)
