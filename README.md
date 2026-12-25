@@ -16,7 +16,7 @@ Phones nowadays are the biggest threat to students. No-Phone-Zone helps you stay
 ```bash
 git clone https://github.com/strahfey/No-Phone-Zone.git
 cd No-Phone-Zone
-pip install ultralytics opencv-python pygame
+pip install ultralytics opencv-python pygame-ce
 
 ```
 ## Audio Setup
